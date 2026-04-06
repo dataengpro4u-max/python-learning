@@ -1,2 +1,2 @@
 # python-learning
-Auther - Prakash Sherekar
+Auther - Prakash (DE)
